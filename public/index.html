@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BasudVista · Tourism guide to Basud, Camarines Norte</title>
+  <meta name="description" content="Find beaches, resorts, food and local shops in Basud, Camarines Norte, and mark the places you have been.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-route="">
+  <!-- =====================================================================
+       BasudVista: ONE page, six screens.
+       style.css holds all the styling, script.js holds all the behavior.
+       script.js shows one <div data-view="..."> at a time, based on the address:
+         #/login   #/   #/destinations   #/destination/<id>   #/map   #/profile
+       ===================================================================== -->
+
+  <!-- ===== Header (hidden on the login screen) ===== -->
+  <header id="site-header" class="site-header">
+    <a class="skip" id="skip-link" href="#main">Skip to content</a>
+    <div class="wrap bar">
+      <a class="brand" href="#/"><img src="img/logo.svg" alt="" width="44" height="32">BasudVista</a>
+      <nav id="nav" class="nav" aria-label="Main">
+        <a href="#/" data-nav="home">Home</a>
+        <a href="#/map" data-nav="map">Explore map</a>
+        <a href="#/destinations" data-nav="destinations">Destinations</a>
+        <a href="#/profile" data-nav="profile">Profile</a>
+        <button class="btn-quiet logout-mobile" type="button" data-logout>Log out</button>
+      </nav>
+      <form class="head-search" id="head-search" role="search">
+        <span data-icon="search"></span>
+        <input type="search" id="head-search-input" placeholder="Search places" aria-label="Search places">
+      </form>
+      <div class="user" id="user-area" hidden>
+        <a class="chip" href="#/profile" aria-label="Your profile"><span class="avatar" id="user-avatar"></span><span class="name" id="user-name"></span></a>
+        <button class="btn-quiet" type="button" data-logout>Log out</button>
+      </div>
+      <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav" data-icon="menu"></button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ===== 1. LOGIN  (#/login) ===== -->
+    <div data-view="login" hidden>
+      <div class="auth">
+          <aside class="auth-art">
+            <a class="brand" href="#/login"><img src="img/logo.svg" alt="" width="44" height="32">BasudVista</a>
+            <div>
+              <h2>Plan your next trip to Basud.</h2>
+              <p>Beaches, resorts, local food and shops on one map, with a list of the places you have already visited.</p>
+              <div class="auth-photos" id="auth-photos" aria-hidden="true">
+                <span class="sun"></span>
+                <img class="p1" id="auth-a" alt="" hidden>
+                <img class="p2" id="auth-b" alt="" hidden>
+              </div>
+            </div>
+            <small id="auth-mode-note" class="auth-note"></small>
+          </aside>
+
+          <div class="auth-main">
+            <div class="auth-card">
+              <h1 id="auth-title">Welcome back</h1>
+              <p class="sub" id="auth-subtitle">Log in to continue to BasudVista.</p>
+
+              <div class="tabs" role="tablist" aria-label="Account">
+                <button type="button" role="tab" id="tab-login" aria-selected="true" aria-controls="auth-form">Log in</button>
+                <button type="button" role="tab" id="tab-register" aria-selected="false" aria-controls="auth-form">Create account</button>
+              </div>
+
+              <form class="form" id="auth-form" novalidate>
+                <div class="form-error" id="auth-form-error" role="alert" hidden></div>
+
+                <div class="field" data-only="register" hidden>
+                  <label for="auth-fullName">Full name</label>
+                  <input class="input" id="auth-fullName" name="fullName" autocomplete="name">
+                  <span class="field-error" data-error="fullName"></span>
+                </div>
+                <div class="field">
+                  <label for="auth-username">Username</label>
+                  <input class="input" id="auth-username" name="username" autocomplete="username" autocapitalize="none" spellcheck="false">
+                  <span class="field-error" data-error="username"></span>
+                </div>
+                <div class="field">
+                  <label for="auth-password">Password</label>
+                  <div class="input-wrap">
+                    <input class="input" id="auth-password" name="password" type="password" autocomplete="current-password">
+                    <button type="button" data-toggle="auth-password" aria-label="Show password"></button>
+                  </div>
+                  <span class="field-error" data-error="password"></span>
+                </div>
+                <div class="field" data-only="register" hidden>
+                  <label for="auth-confirm">Confirm password</label>
+                  <div class="input-wrap">
+                    <input class="input" id="auth-confirm" name="confirm" type="password" autocomplete="new-password">
+                    <button type="button" data-toggle="auth-confirm" aria-label="Show password"></button>
+                  </div>
+                  <span class="field-error" data-error="confirm"></span>
+                </div>
+
+                <button class="btn btn--block" id="auth-submit" type="submit">Log in</button>
+              </form>
+
+              <div class="demo-line">
+                <span>Just looking around?</span>
+                <button class="btn btn--ghost btn--small" type="button" id="auth-demo">Use the demo account</button>
+              </div>
+            </div>
+          </div>
+        </div>
+    </div>
+
+    <!-- ===== 2. HOME  (#/) ===== -->
+    <div data-view="home" hidden>
+          <section class="hero" aria-labelledby="hero-title">
+            <div class="wrap hero-grid">
+              <div>
+                <h1 id="hero-title">Find your next day out in Basud</h1>
+                <p class="lead">Beaches on San Miguel Bay, farm resorts, Bicolano food and local shops, all on one map of Camarines Norte.</p>
+
+                <form class="plan" id="plan" aria-label="Plan your trip">
+                  <div class="field">
+                    <label for="plan-q">Where to?</label>
+                    <input class="input" id="plan-q" name="q" placeholder="Try “Mangcamagong” or “cafe”" autocomplete="off">
+                  </div>
+                  <div class="plan-row">
+                    <div class="field">
+                      <label for="plan-category">Category</label>
+                      <select class="input" id="plan-category" name="category"><option value="">All places</option></select>
+                    </div>
+                    <div class="field">
+                      <label for="plan-date">Travel date</label>
+                      <input class="input" id="plan-date" name="date" type="date">
+                    </div>
+                  </div>
+                  <div class="plan-row">
+                    <fieldset class="field">
+                      <legend class="legend">Travel type</legend>
+                      <div class="pill-group">
+                        <label class="pill"><input type="radio" name="type" value="Solo" checked><span>Solo</span></label>
+                        <label class="pill"><input type="radio" name="type" value="Family/Group"><span>Family or group</span></label>
+                      </div>
+                    </fieldset>
+                    <fieldset class="field">
+                      <legend class="legend">Interests</legend>
+                      <div class="pill-group">
+                        <label class="pill"><input type="checkbox" name="interest" value="beaches"><span>Beaches</span></label>
+                        <label class="pill"><input type="checkbox" name="interest" value="nature"><span>Nature</span></label>
+                        <label class="pill"><input type="checkbox" name="interest" value="food"><span>Food</span></label>
+                      </div>
+                    </fieldset>
+                  </div>
+                  <button class="btn" type="submit">Find destinations on the map</button>
+                </form>
+              </div>
+
+              <figure class="hero-art">
+                <span class="sun" aria-hidden="true"></span>
+                <img class="arch" id="hero-a" alt="" hidden>
+                <img class="disc" id="hero-b" alt="" hidden>
+                <img class="hero-logo" src="img/logo.svg" alt="" id="hero-logo" hidden>
+              </figure>
+            </div>
+            <div class="wave wave--paper" aria-hidden="true"></div>
+          </section>
+
+          <section class="section" aria-labelledby="featured-title">
+            <div class="wrap">
+              <div class="section-head">
+                <div>
+                  <h2 id="featured-title">Featured destinations</h2>
+                  <p>A few places to start with. Open one for photos, tips and its spot on the map.</p>
+                </div>
+                <a class="link-arrow" href="#/destinations">See all destinations <span data-icon="arrow"></span></a>
+              </div>
+              <div class="feature-grid" id="featured"></div>
+              <p class="photo-credit photo-credit--spaced" id="credits"></p>
+            </div>
+          </section>
+
+          <section class="section section--mist" aria-labelledby="browse-title">
+            <div class="wrap">
+              <div class="section-head"><h2 id="browse-title">Browse by what you feel like doing</h2></div>
+              <div class="cat-grid" id="cats"></div>
+            </div>
+          </section>
+
+          <div class="wave wave--sea wave--on-mist" aria-hidden="true"></div>
+          <section class="section section--sea" aria-labelledby="why-title">
+            <div class="wrap">
+              <div class="section-head"><h2 id="why-title">Built for visitors and local businesses</h2></div>
+              <div class="pillars">
+                <div><div class="ico" data-icon="map"></div><h3>One map for everything</h3><p id="map-stat">Beaches, resorts, eateries and shops pinned on the map of Basud.</p></div>
+                <div><div class="ico" data-icon="offline"></div><h3>A map that loads fast</h3><p>The Basud map tiles are saved with the site, so the map still draws when the connection is slow.</p></div>
+                <div><div class="ico" data-icon="check"></div><h3>Keep your own travel log</h3><p>Save favorites, then mark places as visited to build your “Places you’ve been to” list.</p></div>
+              </div>
+            </div>
+          </section>
+  
+    </div>
+
+    <!-- ===== 3. DESTINATIONS  (#/destinations) ===== -->
+    <div data-view="destinations" hidden>
+          <section class="page-head">
+            <div class="wrap">
+              <h1>Destinations</h1>
+              <p>Beaches, resorts, food and shops in Basud. Search by name or pick a category.</p>
+            </div>
+            <div class="wave wave--mist" aria-hidden="true"></div>
+          </section>
+          <section class="section section--mist section--tight">
+            <div class="wrap">
+              <div class="toolbar">
+                <div class="search">
+                  <span id="dest-search-icon"></span>
+                  <input class="input" id="dest-search" type="search" placeholder="Search destinations" aria-label="Search destinations" autocomplete="off">
+                </div>
+                <div class="pill-group" id="dest-chips" role="group" aria-label="Filter by category"></div>
+                <span class="result-count" id="dest-count" aria-live="polite"></span>
+              </div>
+              <div class="grid" id="dest-grid"></div>
+            </div>
+          </section>
+  
+    </div>
+
+    <!-- ===== 4. DESTINATION DETAIL  (#/destination/<id>)  filled in by script.js ===== -->
+    <div data-view="destination" hidden>
+      <div id="detail-view"></div>
+    </div>
+
+    <!-- ===== 5. MAP  (#/map) ===== -->
+    <div data-view="map" class="map-shell" hidden>
+          <aside class="side" id="map-side" aria-label="Places">
+            <button class="side-handle" type="button" id="map-handle" aria-expanded="false" aria-controls="map-side-body">
+              <span id="map-handle-label">Places</span><span id="map-handle-icon"></span>
+            </button>
+            <div id="map-side-body" class="side-body">
+              <div class="side-top">
+                <h1>Explore Basud</h1>
+                <form class="search" id="map-search-form" role="search">
+                  <span id="map-search-icon"></span>
+                  <input class="input" id="map-search" type="search" placeholder="Search a place or category" aria-label="Search places on the map" autocomplete="off">
+                </form>
+                <div class="cat-chips" id="map-chips" role="group" aria-label="Show on map"></div>
+                <div class="trip-note" id="map-trip" hidden></div>
+              </div>
+              <div class="list-head" id="map-list-head" aria-live="polite"></div>
+              <ul class="side-list" id="map-list"></ul>
+            </div>
+          </aside>
+
+          <section class="map-canvas" aria-label="Map of Basud">
+            <div id="map"></div>
+            <div class="map-tools">
+              <button class="btn btn--small" type="button" id="map-locate" aria-pressed="false"><span id="map-locate-icon"></span>My location</button>
+            </div>
+            <div class="map-msg" id="map-msg"><div><h2>Loading the map</h2><p>Getting the Basud tiles ready.</p></div></div>
+          </section>
+  
+    </div>
+
+    <!-- ===== 6. PROFILE  (#/profile) ===== -->
+    <div data-view="profile" hidden>
+          <section class="profile-head">
+            <div class="wrap">
+              <div class="profile-id">
+                <span class="avatar" id="profile-avatar" aria-hidden="true"></span>
+                <div><h1 id="profile-name"></h1><p id="profile-meta"></p></div>
+                <div class="profile-stats">
+                  <div class="stat"><strong id="profile-stat-fav">0</strong><span>Saved</span></div>
+                  <div class="stat"><strong id="profile-stat-visit">0</strong><span>Visited</span></div>
+                </div>
+              </div>
+              <div class="tabbar" role="tablist" aria-label="Profile sections" id="profile-tabs">
+                <button type="button" role="tab" data-tab="favorites" aria-selected="true">Saved favorites</button>
+                <button type="button" role="tab" data-tab="visited" aria-selected="false">Places you've been to</button>
+                <button type="button" role="tab" data-tab="activity" aria-selected="false">Recent activity</button>
+                <button type="button" role="tab" data-tab="settings" aria-selected="false">Account settings</button>
+              </div>
+            </div>
+          </section>
+          <section class="section--mist">
+            <div class="wrap tab-body" id="profile-panel" role="tabpanel" tabindex="-1"></div>
+          </section>
+  
+    </div>
+
+  </main>
+
+  <!-- ===== Footer (hidden on the login and map screens) ===== -->
+  <footer id="site-footer" class="site-footer">
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <a class="brand" href="#/"><img src="img/logo.svg" alt="" width="44" height="32">BasudVista</a>
+          <p>A tourism guide to Basud, Camarines Norte. Find beaches, resorts, food and local shops, then mark the places you have been.</p>
+        </div>
+        <ul>
+          <li><a href="#/">Home</a></li>
+          <li><a href="#/map">Explore map</a></li>
+          <li><a href="#/destinations">Destinations</a></li>
+          <li><a href="#/profile">Profile</a></li>
+        </ul>
+      </div>
+      <div class="fine">
+        <span>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></span>
+        <span id="storage-note"></span>
+      </div>
+    </div>
+  </footer>
+
+
+<!-- AI -->
+  <button id="bv-assistant-toggle" class="bv-assistant-btn" type="button" aria-label="Open BasudVista AI Assistant">
+  Ask BasudVista AI
+</button>
+
+<aside id="bv-assistant-panel" class="bv-assistant-panel hidden" aria-label="BasudVista Travel Assistant">
+  <div class="bv-assistant-header">
+    <div>
+      <strong>BasudVista Trip Guide</strong>
+      <small>Grounded in local Basud data</small>
+    </div>
+    <button id="bv-assistant-close" type="button" aria-label="Close assistant">✕</button>
+  </div>
+
+  <div class="bv-assistant-chips">
+    <button type="button" class="bv-chip" data-prompt="Build a half-day beach and café route near Mangcamagong">Beach & café route</button>
+    <button type="button" class="bv-chip" data-prompt="What spots fit a rainy afternoon?">Rainy afternoon</button>
+    <button type="button" class="bv-chip" data-prompt="Recommend family-friendly destinations in Basud">Family-friendly</button>
+  </div>
+
+  <div id="bv-assistant-messages" class="bv-assistant-messages"></div>
+
+  <form id="bv-assistant-form" class="bv-assistant-form">
+    <input
+      id="bv-assistant-input"
+      type="text"
+      placeholder="Ask about routes, spots, or nearby places..."
+      autocomplete="off"
+      required
+    />
+    <button type="submit">Send</button>
+  </form>
+</aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
