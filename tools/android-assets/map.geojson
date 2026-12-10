@@ -1,0 +1,2011 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-09-20T14:19:20Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/33840460",
+        "natural": "coastline",
+        "source": "SRTM",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0386486,
+          14.0461276
+        ]
+      },
+      "id": "way/33840460"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/241508560",
+        "addr:city": "Basud",
+        "addr:street": "Maharlika Highway",
+        "historic": "memorial",
+        "memorial": "war_memorial",
+        "name": "Bantayog para sa Kapayapaan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9542142,
+          14.0625923
+        ]
+      },
+      "id": "way/241508560"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/867701796",
+        "leisure": "resort",
+        "name": "Arsen's Farmville",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9432908,
+          14.0565838
+        ]
+      },
+      "id": "way/867701796"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/868589124",
+        "admin_level": "6",
+        "building": "commercial",
+        "government": "healthcare",
+        "name": "Basud Municipal Health Office",
+        "office": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9609361,
+          14.0707445
+        ]
+      },
+      "id": "way/868589124"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/868589142",
+        "building": "yes",
+        "name": "Jerxe Hardware",
+        "shop": "hardware",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9622101,
+          14.070724
+        ]
+      },
+      "id": "way/868589142"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/868591408",
+        "building": "commercial",
+        "name": "Municipal Engineering Office",
+        "office": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9602294,
+          14.0710826
+        ]
+      },
+      "id": "way/868591408"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/868596207",
+        "amenity": "fast_food",
+        "brand": "Angel's Burger",
+        "brand:wikidata": "Q62267228",
+        "building": "yes",
+        "cuisine": "burger",
+        "name": "Angel's Burger",
+        "takeaway": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9628444,
+          14.068993
+        ]
+      },
+      "id": "way/868596207"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/868596210",
+        "building": "yes",
+        "name": "Morato Agrivet Supply",
+        "shop": "agrarian",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9629144,
+          14.0689331
+        ]
+      },
+      "id": "way/868596210"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/868596213",
+        "brand": "7-Eleven",
+        "brand:wikidata": "Q259340",
+        "brand:wikipedia": "en:7-Eleven",
+        "building": "yes",
+        "name": "7-Eleven",
+        "shop": "convenience",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9626533,
+          14.0687108
+        ]
+      },
+      "id": "way/868596213"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/868596218",
+        "building": "yes",
+        "shop": "bakery",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9626811,
+          14.068515
+        ]
+      },
+      "id": "way/868596218"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/868601027",
+        "natural": "water",
+        "water": "pond",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9615563,
+          14.0708571
+        ]
+      },
+      "id": "way/868601027"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/868606589",
+        "building": "commercial",
+        "government": "legislative",
+        "name": "Sangguniang Bayan Building",
+        "office": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9612585,
+          14.0717786
+        ]
+      },
+      "id": "way/868606589"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/868609830",
+        "leisure": "sports_centre",
+        "name": "Old Basud Sports Center",
+        "sport": "basketball",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9633168,
+          14.064383
+        ]
+      },
+      "id": "way/868609830"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/868609842",
+        "addr:city": "Basud",
+        "addr:postcode": "4608",
+        "addr:street": "Rizal Street",
+        "addr:street:corner": "Rivera Street",
+        "name": "Basud Development Cooperative",
+        "office": "financial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9625835,
+          14.0652455
+        ]
+      },
+      "id": "way/868609842"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/868915603",
+        "building": "yes",
+        "content": "water",
+        "man_made": "storage_tank",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9588061,
+          14.0656873
+        ]
+      },
+      "id": "way/868915603"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/868917760",
+        "area": "yes",
+        "man_made": "breakwater",
+        "material": "concrete",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9628742,
+          14.0632738
+        ]
+      },
+      "id": "way/868917760"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/872276813",
+        "building": "yes",
+        "shop": "hardware",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9625291,
+          14.0691982
+        ]
+      },
+      "id": "way/872276813"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/918122025",
+        "crop": "rice",
+        "landuse": "farmland",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9816274,
+          14.074154
+        ]
+      },
+      "id": "way/918122025"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/918122026",
+        "crop": "rice",
+        "landuse": "farmland",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9743036,
+          14.0757022
+        ]
+      },
+      "id": "way/918122026"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/918122027",
+        "crop": "rice",
+        "landuse": "farmland",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9721502,
+          14.0683759
+        ]
+      },
+      "id": "way/918122027"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/918128608",
+        "crop": "rice",
+        "landuse": "farmland",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9780595,
+          14.0654798
+        ]
+      },
+      "id": "way/918128608"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/918499798",
+        "crop": "rice",
+        "landuse": "farmland",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9684559,
+          14.0761959
+        ]
+      },
+      "id": "way/918499798"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/918547785",
+        "natural": "water",
+        "water": "pond",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0112502,
+          14.0738487
+        ]
+      },
+      "id": "way/918547785"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/918547787",
+        "natural": "water",
+        "water": "pond",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0092883,
+          14.0741742
+        ]
+      },
+      "id": "way/918547787"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/918547788",
+        "natural": "water",
+        "water": "pond",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0094962,
+          14.0733989
+        ]
+      },
+      "id": "way/918547788"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/918547792",
+        "natural": "water",
+        "water": "pond",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.999066,
+          14.0736702
+        ]
+      },
+      "id": "way/918547792"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/918547793",
+        "natural": "water",
+        "water": "pond",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9990155,
+          14.0739872
+        ]
+      },
+      "id": "way/918547793"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/918547794",
+        "natural": "water",
+        "water": "pond",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9989947,
+          14.0742747
+        ]
+      },
+      "id": "way/918547794"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/919009490",
+        "crop": "rice",
+        "landuse": "farmland",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9913228,
+          14.0659872
+        ]
+      },
+      "id": "way/919009490"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/919009491",
+        "crop": "rice",
+        "landuse": "farmland",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9918464,
+          14.0609743
+        ]
+      },
+      "id": "way/919009491"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/919009492",
+        "crop": "rice",
+        "landuse": "farmland",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9895793,
+          14.0603677
+        ]
+      },
+      "id": "way/919009492"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/931989794",
+        "crop": "rice",
+        "landuse": "farmland",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9889815,
+          14.0742615
+        ]
+      },
+      "id": "way/931989794"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/961909130",
+        "natural": "water",
+        "water": "pond",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0336708,
+          14.0250281
+        ]
+      },
+      "id": "way/961909130"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/961909131",
+        "natural": "water",
+        "water": "pond",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0333194,
+          14.0256742
+        ]
+      },
+      "id": "way/961909131"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/961909132",
+        "natural": "water",
+        "water": "pond",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0328342,
+          14.0263556
+        ]
+      },
+      "id": "way/961909132"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/963855487",
+        "leisure": "resort",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0259951,
+          14.0348655
+        ]
+      },
+      "id": "way/963855487"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/963855491",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0260825,
+          14.0349679
+        ]
+      },
+      "id": "way/963855491"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/983871888",
+        "natural": "wood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9780523,
+          14.0664694
+        ]
+      },
+      "id": "way/983871888"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/983871890",
+        "natural": "wood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.979717,
+          14.0634301
+        ]
+      },
+      "id": "way/983871890"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/983871892",
+        "landuse": "farmland",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9775587,
+          14.0615394
+        ]
+      },
+      "id": "way/983871892"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/983871894",
+        "natural": "wood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9768529,
+          14.062305
+        ]
+      },
+      "id": "way/983871894"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/983876054",
+        "natural": "wood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9761379,
+          14.0564858
+        ]
+      },
+      "id": "way/983876054"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/983876056",
+        "natural": "wood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9813362,
+          14.0625895
+        ]
+      },
+      "id": "way/983876056"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/983876060",
+        "natural": "wood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9746148,
+          14.0494649
+        ]
+      },
+      "id": "way/983876060"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/983876066",
+        "natural": "wood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.981281,
+          14.0637835
+        ]
+      },
+      "id": "way/983876066"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/983876067",
+        "natural": "wood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9819945,
+          14.060341
+        ]
+      },
+      "id": "way/983876067"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/983876069",
+        "natural": "wood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9809422,
+          14.0570289
+        ]
+      },
+      "id": "way/983876069"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/983876071",
+        "natural": "wood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9790953,
+          14.052947
+        ]
+      },
+      "id": "way/983876071"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/983877533",
+        "landuse": "farmland",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9836098,
+          14.0620635
+        ]
+      },
+      "id": "way/983877533"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/983877534",
+        "natural": "wood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9840997,
+          14.06143
+        ]
+      },
+      "id": "way/983877534"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/983877535",
+        "natural": "wood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9843611,
+          14.0640324
+        ]
+      },
+      "id": "way/983877535"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/983877536",
+        "natural": "wood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9872387,
+          14.0666386
+        ]
+      },
+      "id": "way/983877536"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/983877539",
+        "natural": "wood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9863372,
+          14.0705642
+        ]
+      },
+      "id": "way/983877539"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1033869161",
+        "building": "yes",
+        "name": "Municipal Disaster Risk Reduction and Management Office",
+        "office": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9605135,
+          14.0715004
+        ]
+      },
+      "id": "way/1033869161"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1033869163",
+        "leisure": "sports_centre",
+        "name": "New Basud Sports Center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9606945,
+          14.071066
+        ]
+      },
+      "id": "way/1033869163"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1033869169",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9613599,
+          14.0714957
+        ]
+      },
+      "id": "way/1033869169"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1393302222",
+        "is_in": "Mantugawe;Basud",
+        "length": "19",
+        "man_made": "bridge",
+        "material": "steel",
+        "name": "Mantugawe Bridge",
+        "operator": "Camarines Norte District Engineering Office",
+        "ref": "B02732LZ",
+        "source": "DPWH-RBI",
+        "start_date": "1974",
+        "width": "16.86",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9318535,
+          14.0264492
+        ]
+      },
+      "id": "way/1393302222"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4470083409",
+        "name": "palms farm resort",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0397705,
+          14.0693392
+        ]
+      },
+      "id": "node/4470083409"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4876105822",
+        "name": "Krystal Beach Resort",
+        "tourism": "attraction",
+        "category": "Beach",
+        "description": "Relaxing beach resort for families and solo travelers",
+        "travel_type": "Family, Solo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [123.040555, 14.069406]
+      },
+      "id": "node/4876105822"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5678575458",
+        "country": "PH",
+        "flag:name": "Philippines",
+        "flag:type": "national",
+        "flag:wikidata": "Q134627",
+        "man_made": "flagpole",
+        "operator": "Municipal Government of Basud, Camarines Norte",
+        "operator:type": "government",
+        "operator:wikidata": "Q356607",
+        "subject": "Philippines",
+        "subject:wikidata": "Q928",
+        "support": "pole"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9542335,
+          14.0625353
+        ]
+      },
+      "id": "node/5678575458"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5678575459",
+        "addr:city": "Basud",
+        "addr:street": "Maharlika Highway",
+        "historic": "memorial",
+        "memorial": "plaque",
+        "name": "Bantayog para sa Kapayapaan",
+        "start_date": "1980",
+        "wikidata": "Q54877699"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9542141,
+          14.0625645
+        ]
+      },
+      "id": "node/5678575459"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8096392232",
+        "brand": "Palawan Pawnshop",
+        "brand:wikidata": "Q62391488",
+        "name": "Palawan Pawnshop",
+        "shop": "pawnbroker"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9626948,
+          14.0688202
+        ]
+      },
+      "id": "node/8096392232"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8096392236",
+        "name": "Laurent's Pharmacy",
+        "shop": "chemist"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9627025,
+          14.068609
+        ]
+      },
+      "id": "node/8096392236"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8096392237",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9626832,
+          14.0686627
+        ]
+      },
+      "id": "node/8096392237"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8096486401",
+        "man_made": "tower",
+        "tower:type": "bell_tower"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.963595,
+          14.0641445
+        ]
+      },
+      "id": "node/8096486401"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8096519722",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9629996,
+          14.064091
+        ]
+      },
+      "id": "node/8096519722"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8096519723",
+        "amenity": "internet_cafe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9630284,
+          14.0640828
+        ]
+      },
+      "id": "node/8096519723"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8096519785",
+        "amenity": "internet_cafe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9631759,
+          14.0648821
+        ]
+      },
+      "id": "node/8096519785"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8096547925",
+        "name": "Lenz Meatshop",
+        "shop": "deli"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9630876,
+          14.0689492
+        ]
+      },
+      "id": "node/8096547925"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8096547948",
+        "name": "Carillo Meatshop",
+        "shop": "deli"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9634145,
+          14.0689575
+        ]
+      },
+      "id": "node/8096547948"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8099130401",
+        "man_made": "tower",
+        "tower:type": "communication"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9610411,
+          14.0664054
+        ]
+      },
+      "id": "node/8099130401"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8124385866",
+        "country": "PH",
+        "flag:name": "Philippines",
+        "flag:type": "national",
+        "flag:wikidata": "Q134627",
+        "man_made": "flagpole",
+        "operator": "Municipal Government of Basud, Camarines Norte",
+        "operator:type": "government",
+        "operator:wikidata": "Q356607",
+        "subject": "Philippines",
+        "subject:wikidata": "Q928",
+        "support": "pole"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9611918,
+          14.0712943
+        ]
+      },
+      "id": "node/8124385866"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8124385868",
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "Unknown Soldier"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9613403,
+          14.0713559
+        ]
+      },
+      "id": "node/8124385868"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8617667960",
+        "addr:city": "Basud",
+        "addr:housenumber": "Lot 1 Kaunlaran Village",
+        "addr:postcode": "4608",
+        "addr:street": "Maharlika Highway",
+        "amenity": "fast_food",
+        "name": "Basteakoy Basud FoodHub"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9612049,
+          14.072506
+        ]
+      },
+      "id": "node/8617667960"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8617667961",
+        "name": "MTJ Hardware",
+        "shop": "hardware"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9625598,
+          14.0692098
+        ]
+      },
+      "id": "node/8617667961"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8617667962",
+        "brand": "PCSO Lotto",
+        "name": "PCSO Lotto",
+        "shop": "lottery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9625665,
+          14.0691918
+        ]
+      },
+      "id": "node/8617667962"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8617667963",
+        "name": "Ukay-Ukay",
+        "shop": "variety_store"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9628318,
+          14.0691442
+        ]
+      },
+      "id": "node/8617667963"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8617667964",
+        "name": "Super 7",
+        "shop": "water"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9626964,
+          14.0694959
+        ]
+      },
+      "id": "node/8617667964"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8617667967",
+        "name": "Morato Agrivet",
+        "shop": "agrarian"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.962886,
+          14.0689223
+        ]
+      },
+      "id": "node/8617667967"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8617667968",
+        "amenity": "fast_food",
+        "brand": "Angel's Burger",
+        "brand:wikidata": "Q62267228",
+        "cuisine": "burger",
+        "name": "Angel's Burger",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9628353,
+          14.0689927
+        ]
+      },
+      "id": "node/8617667968"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8617667969",
+        "name": "De Vera Sales Center",
+        "shop": "general"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9624652,
+          14.0695566
+        ]
+      },
+      "id": "node/8617667969"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8617667970",
+        "shop": "hardware"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.96271,
+          14.067871
+        ]
+      },
+      "id": "node/8617667970"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8617667971",
+        "brand": "M Lhuillier",
+        "brand:wikidata": "Q83434356",
+        "name": "M Lhuillier",
+        "shop": "pawnbroker"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9626863,
+          14.0678415
+        ]
+      },
+      "id": "node/8617667971"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8617667972",
+        "amenity": "fast_food",
+        "cuisine": "pizza",
+        "name": "Mamita's Pizza"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9628917,
+          14.0690131
+        ]
+      },
+      "id": "node/8617667972"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8617667973",
+        "name": "Coron Bakeshop Malunggay Pandesal",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9627154,
+          14.0683014
+        ]
+      },
+      "id": "node/8617667973"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8617667974",
+        "amenity": "cafe",
+        "cuisine": "bubble_tea",
+        "name": "Cakefrost"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9629359,
+          14.0691086
+        ]
+      },
+      "id": "node/8617667974"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8822884279",
+        "access": "yes",
+        "leisure": "swimming_pool",
+        "name": "MAJ's Resort"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9388736,
+          14.0531641
+        ]
+      },
+      "id": "node/8822884279"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8915560459",
+        "leisure": "resort",
+        "name": "Little Tagaytay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0260215,
+          14.034826
+        ]
+      },
+      "id": "node/8915560459"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8949951843",
+        "name": "Card Bank Basud 1 Branch",
+        "office": "financial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9633957,
+          14.0688627
+        ]
+      },
+      "id": "node/8949951843"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8949951844",
+        "name": "JAS Meatshop",
+        "shop": "deli"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9631856,
+          14.0689258
+        ]
+      },
+      "id": "node/8949951844"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8949951845",
+        "amenity": "restaurant",
+        "cuisine": "filipino",
+        "name": "Lamesa Food House",
+        "takeaway": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9624016,
+          14.0696273
+        ]
+      },
+      "id": "node/8949951845"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9524522481",
+        "amenity": "fast_food",
+        "cuisine": "chicken",
+        "name": "Robi n' Kate Roasters"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9638576,
+          14.0686703
+        ]
+      },
+      "id": "node/9524522481"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9779093720",
+        "country": "PH",
+        "flag:name": "Philippines",
+        "flag:type": "national",
+        "flag:wikidata": "Q134627",
+        "man_made": "flagpole",
+        "operator": "Pinagwarasan Elementary School",
+        "operator:type": "public",
+        "subject": "Philippines",
+        "subject:wikidata": "Q928",
+        "support": "pole"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9796213,
+          14.0465743
+        ]
+      },
+      "id": "node/9779093720"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770065430",
+        "craft": "roofer",
+        "name": "SJK Roofing Center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9620073,
+          14.0705974
+        ]
+      },
+      "id": "node/12770065430"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770065431",
+        "name": "Lavanderia Laundry Shop",
+        "shop": "laundry"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9619171,
+          14.0707683
+        ]
+      },
+      "id": "node/12770065431"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770065432",
+        "brand": "Generika",
+        "name": "MR Sari-sari Store",
+        "shop": "general"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9619289,
+          14.0707443
+        ]
+      },
+      "id": "node/12770065432"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770065433",
+        "amenity": "cafe",
+        "name": "The Teapot Cafe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9618992,
+          14.0708138
+        ]
+      },
+      "id": "node/12770065433"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770065434",
+        "name": "Michael Creation Salon",
+        "shop": "beauty"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9621026,
+          14.0703043
+        ]
+      },
+      "id": "node/12770065434"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770065436",
+        "name": "Torquator Hardware & Construction Supply",
+        "shop": "hardware"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9620184,
+          14.0704821
+        ]
+      },
+      "id": "node/12770065436"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770071411",
+        "name": "Gutierrez Meat Shop",
+        "shop": "butcher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9638266,
+          14.0687926
+        ]
+      },
+      "id": "node/12770071411"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770071412",
+        "name": "MTJ Hardware and Electrical Supply",
+        "shop": "hardware"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.964741,
+          14.0684727
+        ]
+      },
+      "id": "node/12770071412"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770071413",
+        "name": "JK Motorshop",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9636578,
+          14.0688451
+        ]
+      },
+      "id": "node/12770071413"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770071414",
+        "name": "Mavi Computer Shop, Sales & Services",
+        "shop": "computer"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9636829,
+          14.0687613
+        ]
+      },
+      "id": "node/12770071414"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770071417",
+        "name": "Khloe Grocery",
+        "shop": "general"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.963807,
+          14.068689
+        ]
+      },
+      "id": "node/12770071417"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770071418",
+        "name": "Olecram DTH Loading Station",
+        "operator": "Cignal",
+        "shop": "telecommunication"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9637233,
+          14.068756
+        ]
+      },
+      "id": "node/12770071418"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770071419",
+        "name": "S&X Minimart",
+        "shop": "general"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9647133,
+          14.0683857
+        ]
+      },
+      "id": "node/12770071419"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770071420",
+        "craft": "glass",
+        "name": "Ronnie Glass and Aluminum Works"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9637773,
+          14.0688092
+        ]
+      },
+      "id": "node/12770071420"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770082911",
+        "name": "Liwag Printing Station & Sari-Sari Store",
+        "shop": "general"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9626653,
+          14.068892
+        ]
+      },
+      "id": "node/12770082911"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770082913",
+        "amenity": "fast_food",
+        "cuisine": "chicken",
+        "name": "Hannah's Lechon Manok, Liempo, and Fried Chicken",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9625531,
+          14.0692931
+        ]
+      },
+      "id": "node/12770082913"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770082915",
+        "name": "May Minimart",
+        "shop": "general"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9625401,
+          14.0693361
+        ]
+      },
+      "id": "node/12770082915"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770082917",
+        "name": "K-one Department Store",
+        "shop": "department_store"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9622043,
+          14.0701028
+        ]
+      },
+      "id": "node/12770082917"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770082918",
+        "name": "888 Variety Shop",
+        "shop": "variety_store"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9621932,
+          14.0701416
+        ]
+      },
+      "id": "node/12770082918"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770082920",
+        "name": "JSAM Meat Shop",
+        "shop": "butcher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9627038,
+          14.0688029
+        ]
+      },
+      "id": "node/12770082920"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770082922",
+        "amenity": "fast_food",
+        "cuisine": "chicken",
+        "name": "Pinoy Frito Pritong Manok"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9624625,
+          14.0694884
+        ]
+      },
+      "id": "node/12770082922"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770117128",
+        "amenity": "restaurant",
+        "cuisine": "filipino",
+        "name": "Burogtian sa Dahon"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9613223,
+          14.0721049
+        ]
+      },
+      "id": "node/12770117128"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770117129",
+        "female": "yes",
+        "hairdresser": "barber",
+        "male": "yes",
+        "name": "Upper Cutz & Salon",
+        "shop": "hairdresser",
+        "unisex": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9613631,
+          14.0720029
+        ]
+      },
+      "id": "node/12770117129"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12772177529",
+        "name": "NC Buena Hotel",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9628716,
+          14.0683924
+        ]
+      },
+      "id": "node/12772177529"
+    }
+  ]
+}

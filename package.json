@@ -1,0 +1,16 @@
+{
+  "name": "basudvista-web",
+  "version": "1.0.0",
+  "description": "BasudVista: Basud tourism guide, web version",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "setup": "node scripts/setup-leaflet.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@google/genai": "^3.7.0"
+  }
+}

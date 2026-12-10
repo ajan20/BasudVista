@@ -1,0 +1,2503 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-09-20T05:22:17Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/241508560",
+        "addr:city": "Basud",
+        "addr:street": "Maharlika Highway",
+        "historic": "memorial",
+        "memorial": "war_memorial",
+        "name": "Bantayog para sa Kapayapaan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9542142,
+          14.0625923
+        ]
+      },
+      "id": "way/241508560"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/312909110",
+        "amenity": "townhall",
+        "building": "civic",
+        "name": "San Lorenzo Ruiz Municipal Hall",
+        "townhall:type": "municipality",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8691115,
+          14.037206
+        ]
+      },
+      "id": "way/312909110"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/312909111",
+        "addr:place": "Purok 1",
+        "addr:province": "Camarines Norte",
+        "addr:town": "San Lorenzo Ruiz",
+        "addr:village": "Matacong",
+        "amenity": "school",
+        "isced:level": "0-1",
+        "name": "Imelda Elementary School",
+        "operator": "Sn Vicente-San Lorenzo Ruiz District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "561",
+        "population:pupils:2015": "643",
+        "ref": "112263",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1955",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8654583,
+          14.0360936
+        ]
+      },
+      "id": "way/312909111"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/312926477",
+        "addr:province": "Camarines Norte",
+        "addr:street": "Sumil Street",
+        "addr:town": "Basud",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Basud Central School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "1245",
+        "population:pupils:2015": "1353",
+        "ref": "112084",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1969",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9629862,
+          14.0668473
+        ]
+      },
+      "id": "way/312926477"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/312926481",
+        "amenity": "place_of_worship",
+        "denomination": "iglesia_ni_cristo",
+        "name": "Iglesia Ni Cristo",
+        "religion": "christian",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9582767,
+          14.0647988
+        ]
+      },
+      "id": "way/312926481"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/312928791",
+        "tourism": "hotel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9305598,
+          14.0834664
+        ]
+      },
+      "id": "way/312928791"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/313522843",
+        "addr:city": "Daet",
+        "addr:province": "Camarines Norte",
+        "amenity": "school",
+        "isced:level": "0-1",
+        "name": "Anita V. Romero Elementary School",
+        "operator:type": "public",
+        "ref": "173019",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9456166,
+          14.0983637
+        ]
+      },
+      "id": "way/313522843"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/313523655",
+        "amenity": "townhall",
+        "building": "yes",
+        "name": "Daet Municipal Hall",
+        "townhall:type": "municipality",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9573697,
+          14.092422
+        ]
+      },
+      "id": "way/313523655"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/313523656",
+        "addr:city": "Daet",
+        "addr:postcode": "4600",
+        "addr:street": "Andaya Road",
+        "amenity": "police",
+        "building": "yes",
+        "name": "Daet PNP - Main",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9583184,
+          14.0927266
+        ]
+      },
+      "id": "way/313523656"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453146552",
+        "addr:province": "Camarines Norte",
+        "addr:town": "San Vicente",
+        "amenity": "school",
+        "isced:level": "2-3",
+        "name": "Fabrica High School",
+        "operator": "San Vicente-San Lorenzo Ruiz District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "176",
+        "population:pupils:2015": "176",
+        "ref": "309605",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2002",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.858861,
+          14.0741014
+        ]
+      },
+      "id": "way/453146552"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/606582559",
+        "addr:city": "Daet",
+        "addr:province": "Camarines Norte",
+        "addr:street": "Sampaguita Street",
+        "amenity": "school",
+        "isced:level": "0-1",
+        "name": "Mancruz Elementary School",
+        "operator:type": "public",
+        "ref": "173015",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9552297,
+          14.0963251
+        ]
+      },
+      "id": "way/606582559"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/626315815",
+        "addr:province": "Camarines Norte",
+        "addr:street": "Maharlika Highway",
+        "addr:town": "Basud",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Langa Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "174",
+        "population:pupils:2015": "194",
+        "ref": "112091",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2000",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9400493,
+          14.0482977
+        ]
+      },
+      "id": "way/626315815"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/626318651",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "amenity": "school",
+        "isced:level": "0-2",
+        "name": "Pagsangahan Integrated School",
+        "old_name": "Pagsangahan Elementary School",
+        "old_ref": "112098",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "381",
+        "population:pupils:2015": "453",
+        "ref": "501737",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1937",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9329442,
+          14.0286331
+        ]
+      },
+      "id": "way/626318651"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/626318654",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "amenity": "school",
+        "isced:level": "2-3",
+        "name": "San Felipe National High School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "882",
+        "population:pupils:2015": "882",
+        "ref": "301915",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1989",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9286296,
+          14.0118713
+        ]
+      },
+      "id": "way/626318654"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/626318655",
+        "addr:neighbourhood": "Purok 2",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "addr:village": "San Felipe",
+        "amenity": "school",
+        "isced:level": "0-1",
+        "name": "San Felipe Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "706",
+        "population:pupils:2015": "805",
+        "ref": "112103",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2000",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9303934,
+          14.0123346
+        ]
+      },
+      "id": "way/626318655"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/673544817",
+        "amenity": "school",
+        "grades": "7-12",
+        "name": "Basud National High School - Sergia Pimentel Jarencio Campus",
+        "name:en": "Basud National High School Extension Campus",
+        "operator": "Schools Division of Camarines Norte",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9670954,
+          14.0623371
+        ]
+      },
+      "id": "way/673544817"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/725231180",
+        "addr:place": "Quinapaguian",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Mercedes",
+        "amenity": "school",
+        "isced:level": "0-1",
+        "name": "Quinapaguian Elementary School",
+        "operator": "Mercedes District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "117",
+        "population:pupils:2015": "136",
+        "ref": "112237",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1966",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0700169,
+          14.0681593
+        ]
+      },
+      "id": "way/725231180"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/725231181",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Mercedes",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Lope Manlangit Elementary School",
+        "operator": "Mercedes District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "99",
+        "population:pupils:2015": "121",
+        "ref": "112230",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2002",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0938126,
+          14.081056
+        ]
+      },
+      "id": "way/725231181"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/735358962",
+        "addr:place": "San Jose",
+        "addr:province": "Camarines Norte",
+        "addr:town": "San Vicente",
+        "amenity": "school",
+        "isced:level": "0-1",
+        "name": "L. Opeda Elementary School",
+        "operator": "San Vicente-San Lorenzo Ruiz District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "343",
+        "population:pupils:2015": "393",
+        "ref": "112264",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1942",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8672491,
+          14.0732257
+        ]
+      },
+      "id": "way/735358962"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/756434501",
+        "addr:place": "Mambalite",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Daet",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Goito Pimentel Elementary School",
+        "operator": "Daet South District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "420",
+        "population:pupils:2015": "487",
+        "ref": "112146",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1994",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9825784,
+          14.0911489
+        ]
+      },
+      "id": "way/756434501"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/756434502",
+        "addr:place": "Mambalite",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Daet",
+        "amenity": "school",
+        "isced:level": "2-3",
+        "name": "Porfirio R. Ponayo High School",
+        "operator": "Daet North District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "344",
+        "population:pupils:2015": "344",
+        "ref": "309612",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2000",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.981987,
+          14.0927703
+        ]
+      },
+      "id": "way/756434502"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/756438939",
+        "addr:province": "Camarines Norte",
+        "addr:town": "San Lorenzo Ruiz",
+        "addr:village": "Maisog",
+        "amenity": "school",
+        "description": "Needs validation. Is this a school?",
+        "isced:level": "1",
+        "name": "Maisog Elementary School",
+        "operator": "Sn Vicente-San Lorenzo Ruiz District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "37",
+        "population:pupils:2015": "37",
+        "ref": "112265",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1995",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8808444,
+          14.0524941
+        ]
+      },
+      "id": "way/756438939"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/756438949",
+        "addr:place": "Mampurog",
+        "addr:province": "Camarines Norte",
+        "addr:town": "San Lorenzo Ruiz",
+        "amenity": "school",
+        "isced:level": "2-3",
+        "name": "San Lorenzo Ruiz National High School",
+        "old_name": "Matacong National High School",
+        "operator": "Sn Vicente-San Lorenzo Ruiz District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "628",
+        "population:pupils:2015": "628",
+        "ref": "301903",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1972",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8765729,
+          14.0403886
+        ]
+      },
+      "id": "way/756438949"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/756438961",
+        "addr:place": "Purok 6",
+        "addr:province": "Camarines Norte",
+        "addr:town": "San Lorenzo Ruiz",
+        "addr:village": "Mampurog",
+        "amenity": "school",
+        "isced:level": "0-1",
+        "name": "Mampurog Elementary School",
+        "operator": "Sn Vicente-San Lorenzo Ruiz District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "410",
+        "population:pupils:2015": "472",
+        "ref": "112266",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1940",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8840353,
+          14.0459369
+        ]
+      },
+      "id": "way/756438961"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/760685084",
+        "addr:municipality": "Mercedes",
+        "addr:place": "Masalong-salong",
+        "addr:province": "Camarines Norte",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Masalongsalong Elementary School",
+        "operator": "Mercedes District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "217",
+        "population:pupils:2015": "250",
+        "ref": "112233",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2002",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0640254,
+          13.9893698
+        ]
+      },
+      "id": "way/760685084"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/773692295",
+        "addr:province": "Camarines Norte",
+        "addr:street": "San Vicente Street",
+        "addr:town": "Mercedes",
+        "addr:village": "Matoogtoog",
+        "amenity": "school",
+        "isced:level": "2-3",
+        "name": "Pablo S. Villafuerte High School",
+        "operator": "Mercedes District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "431",
+        "population:pupils:2015": "431",
+        "ref": "301907",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1995",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0382931,
+          14.0118666
+        ]
+      },
+      "id": "way/773692295"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/793748898",
+        "addr:place": "Fabrica",
+        "addr:province": "Camarines Norte",
+        "addr:town": "San Vicente",
+        "amenity": "school",
+        "isced:level": "0-1",
+        "name": "Bernardo Olis Elementary School",
+        "old_name": "Fabrica Elementary School",
+        "operator": "San Vicente-San Lorenzo Ruiz District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "183",
+        "population:pupils:2015": "206",
+        "ref": "112261",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1975",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8528554,
+          14.0732603
+        ]
+      },
+      "id": "way/793748898"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/814179711",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Mercedes",
+        "addr:village": "Caringo",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "F.P. Ibasco Elementary School",
+        "operator": "Mercedes District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "178",
+        "population:pupils:2015": "202",
+        "ref": "112224",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1956",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0948839,
+          14.040734
+        ]
+      },
+      "id": "way/814179711"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/814179712",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Mercedes",
+        "amenity": "school",
+        "isced:level": "2-3",
+        "name": "Caringo High School – Annex",
+        "old_name": "Basud National High School – Caringo High School",
+        "operator": "Mercedes District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "151",
+        "population:pupils:2015": "151",
+        "ref": "309603",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2003",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0993699,
+          14.041879
+        ]
+      },
+      "id": "way/814179712"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/854193754",
+        "addr:place": "Purok 1",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "addr:village": "Caayunan",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Balce Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "136",
+        "population:pupils:2015": "157",
+        "ref": "112083",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1969",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9467009,
+          13.9918252
+        ]
+      },
+      "id": "way/854193754"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/854197139",
+        "addr:province": "Camarines Norte",
+        "addr:town": "San Lorenzo Ruiz",
+        "addr:village": "Dagotdotan",
+        "amenity": "school",
+        "isced:level": "0-1",
+        "name": "S. Delos Santos Elementary School",
+        "operator": "Sn Vicente-San Lorenzo Ruiz District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "156",
+        "population:pupils:2015": "171",
+        "ref": "112270",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1994",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8986879,
+          14.0614317
+        ]
+      },
+      "id": "way/854197139"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/854198595",
+        "addr:neighbourhood": "Purok 2",
+        "addr:province": "Camarines Norte",
+        "addr:town": "San Lorenzo Ruiz",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Salvacion Elementary School",
+        "operator": "Sn Vicente-San Lorenzo Ruiz District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "321",
+        "population:pupils:2015": "367",
+        "ref": "112271",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1951",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9107468,
+          14.0692989
+        ]
+      },
+      "id": "way/854198595"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/854198686",
+        "addr:place": "Purok 4",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Daet",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Calasgasan Elementary School",
+        "operator": "Daet South District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "542",
+        "population:pupils:2015": "621",
+        "ref": "112141",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1995",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9368616,
+          14.0855816
+        ]
+      },
+      "id": "way/854198686"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/866860722",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Angas Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "221",
+        "population:pupils:2015": "263",
+        "ref": "112082",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2000",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.017788,
+          14.0459358
+        ]
+      },
+      "id": "way/866860722"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/866868945",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Mercedes",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Hinipaan Elementary School",
+        "operator": "Mercedes District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "422",
+        "population:pupils:2015": "482",
+        "ref": "112227",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2002",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0496329,
+          14.0029874
+        ]
+      },
+      "id": "way/866868945"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/867918185",
+        "addr:city": "Daet",
+        "addr:postcode": "4600",
+        "addr:street": "Andaya Road",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Rural Health Unit 1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.958481,
+          14.0928324
+        ]
+      },
+      "id": "way/867918185"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/868589129",
+        "addr:street": "Maharlika Highway",
+        "addr:town": "Basud",
+        "amenity": "townhall",
+        "building": "civic",
+        "building:levels": "2",
+        "name": "Basud Municipal Hall",
+        "operator": "Municipality of Basud",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9609597,
+          14.0712568
+        ]
+      },
+      "id": "way/868589129"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/868589179",
+        "amenity": "townhall",
+        "building": "yes",
+        "name": "Poblacion 2 Barangay Hall",
+        "townhall:type": "barangay",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9628428,
+          14.0700694
+        ]
+      },
+      "id": "way/868589179"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/868591407",
+        "amenity": "fire_station",
+        "building": "civic",
+        "name": "Basud Municipal Fire Station",
+        "source": "interpolation",
+        "source_ref": "https://osm.org/node/9524668784",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9603627,
+          14.0714467
+        ]
+      },
+      "id": "way/868591407"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/868596220",
+        "amenity": "marketplace",
+        "name": "Basud Public Market",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9625433,
+          14.0681336
+        ]
+      },
+      "id": "way/868596220"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/868606591",
+        "addr:province": "Camarines Norte",
+        "addr:street": "Esperanza Street",
+        "addr:town": "Basud",
+        "addr:village": "Poblacion 1",
+        "amenity": "school",
+        "isced:level": "2-3",
+        "name": "Basud National High School - Main Campus",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "2200",
+        "population:pupils:2015": "2200",
+        "ref": "301889",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1966",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9639191,
+          14.0649134
+        ]
+      },
+      "id": "way/868606591"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/868609831",
+        "amenity": "townhall",
+        "building": "yes",
+        "name": "Poblacion 1 Barangay Hall",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9629843,
+          14.0643257
+        ]
+      },
+      "id": "way/868609831"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/881017192",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Mercedes",
+        "addr:village": "Matoogtoog",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Claro E. Ibasco Elementary School",
+        "operator": "Mercedes District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "186",
+        "population:pupils:2015": "211",
+        "ref": "112234",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1954",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0400015,
+          14.0203457
+        ]
+      },
+      "id": "way/881017192"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/881021337",
+        "addr:province": "Camarines Norte",
+        "addr:street": "Mangcamagong Road",
+        "addr:town": "Basud",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Mangcamagong Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "233",
+        "population:pupils:2015": "265",
+        "ref": "112094",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1976",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0271319,
+          14.0417518
+        ]
+      },
+      "id": "way/881021337"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/881025080",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Mercedes",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Cayucyucan Elementary School",
+        "operator": "Mercedes District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "144",
+        "population:pupils:2015": "170",
+        "ref": "112222",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2002",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0414938,
+          14.0709861
+        ]
+      },
+      "id": "way/881025080"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/881227647",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Mercedes",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Mambungalon Elementary School",
+        "operator": "Mercedes District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "368",
+        "population:pupils:2015": "424",
+        "ref": "112231",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2002",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0417882,
+          14.0908205
+        ]
+      },
+      "id": "way/881227647"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/881229595",
+        "addr:neighbourhood": "Purok 2",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Mercedes",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Gaboc Elementary School",
+        "operator": "Mercedes District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "91",
+        "population:pupils:2015": "110",
+        "ref": "112225",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1967",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0248239,
+          14.0825065
+        ]
+      },
+      "id": "way/881229595"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/881234296",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Briñas Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "176",
+        "population:pupils:2015": "195",
+        "ref": "112085",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1950",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9972702,
+          14.047809
+        ]
+      },
+      "id": "way/881234296"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/881248989",
+        "addr:neighbourhood": "Purok 2",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "addr:village": "Taisan",
+        "amenity": "school",
+        "isced:level": "2-3",
+        "name": "Dominador Narido High School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "280",
+        "population:pupils:2015": "280",
+        "ref": "309611",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2000",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9964629,
+          14.0585146
+        ]
+      },
+      "id": "way/881248989"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/881250697",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Tacad Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "195",
+        "population:pupils:2015": "231",
+        "ref": "112106",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2002",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9961531,
+          14.064586
+        ]
+      },
+      "id": "way/881250697"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/881251942",
+        "addr:place": "Hinampacan",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Hinampacan Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "146",
+        "population:pupils:2015": "181",
+        "ref": "112090",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2002",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.006267,
+          14.0797853
+        ]
+      },
+      "id": "way/881251942"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/881255988",
+        "addr:place": "Lidong",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Fulgueras Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "71",
+        "population:pupils:2015": "82",
+        "ref": "112088",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1992",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0136874,
+          14.0041219
+        ]
+      },
+      "id": "way/881255988"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/881921508",
+        "addr:neighbourhood": "Purok 2",
+        "addr:postcode": "4608",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "addr:village": "Pinagwarasan",
+        "amenity": "school",
+        "contact:facebook": "https://www.facebook.com/pinagwarasan.esofficial",
+        "isced:level": "1",
+        "name": "Pinagwarasan Elementary School",
+        "name:en": "Pinagwarasan Elementary School",
+        "name:tl": "Paaralang Elementarya ng Pinagwarasan",
+        "operator": "Basud District, Camarines Norte School Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "246",
+        "population:pupils:2015": "276",
+        "ref": "112100",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2000",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9795737,
+          14.0464331
+        ]
+      },
+      "id": "way/881921508"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/881926386",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Oliva Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "167",
+        "population:pupils:2015": "198",
+        "ref": "112097",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2000",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9971797,
+          14.0127988
+        ]
+      },
+      "id": "way/881926386"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/881931912",
+        "amenity": "school",
+        "name": "Manmuntay Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9742193,
+          14.0461814
+        ]
+      },
+      "id": "way/881931912"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/881931918",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Mocong Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "123",
+        "population:pupils:2015": "143",
+        "ref": "112096",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2002",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9794312,
+          14.0627208
+        ]
+      },
+      "id": "way/881931918"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/881965323",
+        "addr:neighbourhood": "Purok 2",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "addr:village": "Bactas",
+        "amenity": "school",
+        "grades": "K-6",
+        "isced:level": "1",
+        "name": "Don Juan Pimentel Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "276",
+        "population:pupils:2015": "321",
+        "ref": "112087",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1992",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9588871,
+          14.0798523
+        ]
+      },
+      "id": "way/881965323"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/882311783",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Taba-Taba Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "92",
+        "population:pupils:2015": "112",
+        "ref": "112105",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2002",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0234754,
+          14.0579786
+        ]
+      },
+      "id": "way/882311783"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/882354003",
+        "addr:neighbourhood": "Purok 2",
+        "addr:place": "Guinatungan",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Guinatungan Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "131",
+        "population:pupils:2015": "148",
+        "ref": "112089",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1993",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8997667,
+          13.9911558
+        ]
+      },
+      "id": "way/882354003"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/882358573",
+        "addr:place": "Purok 1",
+        "addr:province": "Camarines Norte",
+        "addr:town": "San Lorenzo Ruiz",
+        "addr:village": "San Isidro",
+        "amenity": "school",
+        "isced:level": "2-3",
+        "name": "San Isidro High School",
+        "old_name": "Alcantara High School",
+        "operator": "Sn Vicente-San Lorenzo Ruiz District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "177",
+        "population:pupils:2015": "177",
+        "ref": "309606",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2001",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8635815,
+          13.9872078
+        ]
+      },
+      "id": "way/882358573"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/882771435",
+        "amenity": "school",
+        "name": "Zion Christian Academy",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9419309,
+          14.0916354
+        ]
+      },
+      "id": "way/882771435"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/884120485",
+        "addr:province": "Camarines Norte",
+        "addr:street": "Maharlika Highway",
+        "addr:town": "Daet",
+        "addr:village": "Pamorangon",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Gregorio Pimentel Memorial School",
+        "old_name": "Gregorio Pimentel Elementary School",
+        "operator": "Daet South District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "455",
+        "population:pupils:2015": "522",
+        "ref": "112147",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2000",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9575578,
+          14.0911151
+        ]
+      },
+      "id": "way/884120485"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/884289194",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "addr:village": "Mampili",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Mampili Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "116",
+        "population:pupils:2015": "147",
+        "ref": "112092",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2002",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9782812,
+          14.0724368
+        ]
+      },
+      "id": "way/884289194"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/884291529",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Primo R. Samonte Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "238",
+        "population:pupils:2015": "273",
+        "ref": "112102",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1948",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9510796,
+          14.0572914
+        ]
+      },
+      "id": "way/884291529"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/884292044",
+        "addr:place": "Mandazo",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Mandazo Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "99",
+        "population:pupils:2015": "113",
+        "ref": "112093",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2002",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0202031,
+          14.0286289
+        ]
+      },
+      "id": "way/884292044"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/884389298",
+        "addr:place": "Purok 6",
+        "addr:province": "Camarines Norte",
+        "addr:town": "San Lorenzo Ruiz",
+        "addr:village": "Matacong",
+        "amenity": "school",
+        "isced:level": "0-1",
+        "name": "Matacong Resettlement Elementary School",
+        "operator": "Sn Vicente-San Lorenzo Ruiz District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "66",
+        "population:pupils:2015": "73",
+        "ref": "112269",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1986",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8496059,
+          14.0084238
+        ]
+      },
+      "id": "way/884389298"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/884416117",
+        "addr:place": "Purok 2",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Matnog Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "251",
+        "population:pupils:2015": "282",
+        "ref": "112095",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2002",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9453339,
+          14.0759244
+        ]
+      },
+      "id": "way/884416117"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/918549616",
+        "addr:city": "Basud",
+        "addr:street": "Mangcamagong Road",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "roman_catholic",
+        "name": "Parish of Our Lady of Perpetual Help",
+        "religion": "christian",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0002994,
+          14.0547824
+        ]
+      },
+      "id": "way/918549616"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/961532916",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "roman_catholic",
+        "name": "Parish of St. Philip the Apostle",
+        "operator": "Diocese of Daet",
+        "religion": "christian",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.931124,
+          14.0136692
+        ]
+      },
+      "id": "way/961532916"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/967411970",
+        "addr:place": "San Jose",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "San Jose Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "120",
+        "population:pupils:2015": "140",
+        "ref": "112104",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2002",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9618306,
+          14.0470023
+        ]
+      },
+      "id": "way/967411970"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/967414685",
+        "addr:place": "Caayunan",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Basud",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Caayunan Elementary School",
+        "operator": "Basud District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "88",
+        "population:pupils:2015": "99",
+        "ref": "112086",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "1992",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9675558,
+          13.998675
+        ]
+      },
+      "id": "way/967414685"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/968038852",
+        "addr:place": "Bibirao",
+        "addr:province": "Camarines Norte",
+        "addr:town": "Daet",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "Don S. Carranceja Memorial School",
+        "old_name": "Bibirao Elementary School",
+        "operator": "Daet South District of Camarines Norte Schools Division, DepEd",
+        "operator:type": "public",
+        "population:pupils:2012": "215",
+        "population:pupils:2015": "244",
+        "ref": "112144",
+        "source": "Department of Education, Philippines",
+        "source:date": "2012",
+        "start_date": "2000",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9214166,
+          14.0937282
+        ]
+      },
+      "id": "way/968038852"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/997626996",
+        "amenity": "place_of_worship",
+        "brand": "Iglesia ni Cristo",
+        "building": "church",
+        "denomination": "iglesia_ni_cristo",
+        "name": "Lokal ng San Lorenzo Ruiz",
+        "name:en": "Locale of San Lorenzo Ruiz",
+        "religion": "christian",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8641777,
+          14.0339054
+        ]
+      },
+      "id": "way/997626996"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1007851716",
+        "alt_name": "St. Lorenzo Ruiz Parish",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "roman_catholic",
+        "name": "Parish of San Lorenzo Ruiz of Manila",
+        "religion": "christian",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8690021,
+          14.0365282
+        ]
+      },
+      "id": "way/1007851716"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1033869170",
+        "addr:street": "Maharlika Highway",
+        "addr:town": "Basud",
+        "amenity": "police",
+        "building": "yes",
+        "building:levels": "3",
+        "name": "Basud Municipal Police Station",
+        "operator": "Philippine National Police",
+        "operator:short": "PNP",
+        "operator:wikidata": "Q963772",
+        "operator:wikipedia": "tl:Pambansang Pulisya ng Pilipinas",
+        "source": "interpolation",
+        "source_ref": "https://osm.org/node/9524668783",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9615766,
+          14.0712735
+        ]
+      },
+      "id": "way/1033869170"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1033874729",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "roman_catholic",
+        "name": "Parish of St. Raphael the Archangel",
+        "religion": "christian",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9636812,
+          14.0643319
+        ]
+      },
+      "id": "way/1033874729"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4315374189",
+        "addr:housenumber": "162",
+        "addr:postcode": "4600",
+        "addr:street": "Maharlika Highway",
+        "name": "YLARAN house location162",
+        "tourism": "guest_house"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9573334,
+          14.0982195
+        ]
+      },
+      "id": "node/4315374189"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4470083409",
+        "name": "palms farm resort",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0397705,
+          14.0693392
+        ]
+      },
+      "id": "node/4470083409"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4499445790",
+        "name": "Mananap Resort",
+        "operator:type": "private",
+        "tourism": "picnic_site"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8574004,
+          14.0664924
+        ]
+      },
+      "id": "node/4499445790"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4499448067",
+        "addr:place": "Fabrica",
+        "amenity": "townhall",
+        "name": "Fabrica Barangay Hall",
+        "townhall:type": "barangay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8524866,
+          14.0736212
+        ]
+      },
+      "id": "node/4499448067"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4501482489",
+        "name": "D House Hotel",
+        "name:en": "D House Hotel",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9466958,
+          14.0953017
+        ]
+      },
+      "id": "node/4501482489"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4792964027",
+        "name": "Zipline in matacong",
+        "name:en": "Zipline in matacong",
+        "tourism": "camp_site"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8630322,
+          14.0380157
+        ]
+      },
+      "id": "node/4792964027"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4876105822",
+        "name": "Krystal Beach Resort",
+        "name:en": "Krystal Beach Resort",
+        "tourism": "attraction"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.040555,
+          14.069406
+        ]
+      },
+      "id": "node/4876105822"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5517721022",
+        "addr:place": "Mampurog",
+        "name": "La Vista de Mapurog",
+        "name:en": "La Vista de MapurogBgr",
+        "tourism": "camp_site"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8824493,
+          14.0475734
+        ]
+      },
+      "id": "node/5517721022"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5678575459",
+        "addr:city": "Basud",
+        "addr:street": "Maharlika Highway",
+        "historic": "memorial",
+        "memorial": "plaque",
+        "name": "Bantayog para sa Kapayapaan",
+        "start_date": "1980",
+        "wikidata": "Q54877699"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9542141,
+          14.0625645
+        ]
+      },
+      "id": "node/5678575459"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5927784186",
+        "addr:place": "Purok 3",
+        "addr:postcode": "4610",
+        "addr:village": "Matacong",
+        "amenity": "fire_station",
+        "name": "San Lorenzo Ruiz Fire Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8621949,
+          14.0351339
+        ]
+      },
+      "id": "node/5927784186"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5927785385",
+        "amenity": "place_of_worship",
+        "name": "Jehova Witness Churh"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8646904,
+          14.0353253
+        ]
+      },
+      "id": "node/5927785385"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5927785386",
+        "addr:place": "Matacong",
+        "amenity": "place_of_worship",
+        "denomination": "roman_catholic",
+        "name": "Matacong Chapel",
+        "religion": "christian"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.8632772,
+          14.0349589
+        ]
+      },
+      "id": "node/5927785386"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6839011886",
+        "name": "Nathaniel's House",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9567617,
+          14.0975946
+        ]
+      },
+      "id": "node/6839011886"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7092918386",
+        "addr:postcode": "4600",
+        "addr:street": "Laurencio Street",
+        "addr:village": "Magang",
+        "amenity": "place_of_worship",
+        "email": "dannfl126@gmail.com",
+        "name": "Camarines Norte Christ's Church",
+        "phone": "+63 938 953 4975",
+        "religion": "christian"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9529471,
+          14.0984803
+        ]
+      },
+      "id": "node/7092918386"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8096486402",
+        "amenity": "school",
+        "name": "Basud Parochial School",
+        "operator": "Diocese of Daet",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9637483,
+          14.0638088
+        ]
+      },
+      "id": "node/8096486402"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8096519806",
+        "amenity": "place_of_worship",
+        "name": "Jesus the New and Living Way Ministries",
+        "religion": "christian"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9650972,
+          14.0636926
+        ]
+      },
+      "id": "node/8096519806"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8096519807",
+        "addr:city": "Basud",
+        "addr:street": "Del Rosario Street",
+        "amenity": "school",
+        "grades": "K-6",
+        "name": "Christian Foundational Learning Center",
+        "operator": "JNLWM",
+        "operator:type": "private",
+        "religion": "christian"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9651073,
+          14.0636688
+        ]
+      },
+      "id": "node/8096519807"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8124385867",
+        "artwork_type": "sculpture",
+        "name": "Pineapple",
+        "tourism": "artwork"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9611724,
+          14.0714645
+        ]
+      },
+      "id": "node/8124385867"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8124385868",
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "Unknown Soldier"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9613403,
+          14.0713559
+        ]
+      },
+      "id": "node/8124385868"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8530912185",
+        "addr:city": "Basud",
+        "addr:street": "Mangcamagong Road",
+        "amenity": "place_of_worship",
+        "denomination": "catholic",
+        "religion": "christian"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0003469,
+          14.0549764
+        ]
+      },
+      "id": "node/8530912185"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8920971257",
+        "amenity": "place_of_worship",
+        "denomination": "catholic",
+        "name": "Tulay na Bato Chapel",
+        "religion": "christian"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.959119,
+          14.0777847
+        ]
+      },
+      "id": "node/8920971257"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770071415",
+        "amenity": "place_of_worship",
+        "denomination": "baptist",
+        "name": "Bayanihan Bible Baptist Church",
+        "religion": "christian"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9647589,
+          14.068313
+        ]
+      },
+      "id": "node/12770071415"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770071421",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Twins Drugstore"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9638334,
+          14.0686753
+        ]
+      },
+      "id": "node/12770071421"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770082912",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "D'Rite Aid Generics Pharmacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9621268,
+          14.0702536
+        ]
+      },
+      "id": "node/12770082912"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770082914",
+        "amenity": "bank",
+        "brand": "BDO Network Bank",
+        "name": "BDO Network Bank Camarines Norte - Basud Branch"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9622516,
+          14.0699217
+        ]
+      },
+      "id": "node/12770082914"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770082916",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "JRM Doctors Pharmacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9625153,
+          14.0693961
+        ]
+      },
+      "id": "node/12770082916"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12772177529",
+        "name": "NC Buena Hotel",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9628716,
+          14.0683924
+        ]
+      },
+      "id": "node/12772177529"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "c8a43551-28d6-4804-ab92-5c39ab2ce27b",
+    "fullName": "Demo Traveler",
+    "username": "demo",
+    "salt": "28a8847ca27b590c1477d6ee86d59976",
+    "hash": "6baf9b37d42a6b233ed2cd09a7e9f17c587b4310cd9cc60f63cd599852321d4049fbe6cd0a600b564274ff4c726e9c7cc964a9de625bb10b1f70c6b0891c8a71",
+    "createdAt": "2026-12-06T06:30:32.947Z",
+    "favorites": [],
+    "visited": [],
+    "activity": []
+  },
+  {
+    "id": "39b0e3a5-5fab-4e74-887a-04122b1283dd",
+    "fullName": "ajan",
+    "username": "ajan",
+    "salt": "54dc0a7a9f5ec534d6564635b18e96c4",
+    "hash": "ccc0dbfad387da806b6a06cc56ae2a3e67235dfb8639b9cd0008b3a76c0047de1f8cc0b3d9b57b8b5ba59122ec022f3d864a4f5f509a2fc8e997eab1bf2e5180",
+    "createdAt": "2026-12-06T06:45:37.180Z",
+    "favorites": [
+      "arsens-farmville",
+      "bantayog-para-sa-kapayapaan",
+      "angels-burger-basud"
+    ],
+    "visited": [
+      {
+        "id": "angels-burger-basud",
+        "at": "2026-12-06T15:42:17.838Z"
+      },
+      {
+        "id": "bantayog-para-sa-kapayapaan",
+        "at": "2026-12-06T15:26:52.020Z"
+      },
+      {
+        "id": "arsens-farmville",
+        "at": "2026-12-06T12:06:09.875Z"
+      }
+    ],
+    "activity": [
+      {
+        "type": "login",
+        "at": "2026-12-10T12:54:55.310Z"
+      },
+      {
+        "type": "login",
+        "at": "2026-12-10T12:40:21.441Z"
+      },
+      {
+        "type": "login",
+        "at": "2026-12-10T12:35:27.418Z"
+      },
+      {
+        "type": "visit",
+        "id": "angels-burger-basud",
+        "at": "2026-12-06T15:42:17.838Z"
+      },
+      {
+        "type": "favorite",
+        "id": "angels-burger-basud",
+        "at": "2026-12-06T15:42:14.891Z"
+      },
+      {
+        "type": "login",
+        "at": "2026-12-06T15:37:34.528Z"
+      },
+      {
+        "type": "visit",
+        "id": "bantayog-para-sa-kapayapaan",
+        "at": "2026-12-06T15:26:52.020Z"
+      },
+      {
+        "type": "unvisit",
+        "id": "bantayog-para-sa-kapayapaan",
+        "at": "2026-12-06T15:26:51.517Z"
+      },
+      {
+        "type": "favorite",
+        "id": "bantayog-para-sa-kapayapaan",
+        "at": "2026-12-06T15:26:50.477Z"
+      },
+      {
+        "type": "visit",
+        "id": "bantayog-para-sa-kapayapaan",
+        "at": "2026-12-06T15:17:22.579Z"
+      },
+      {
+        "type": "unvisit",
+        "id": "bantayog-para-sa-kapayapaan",
+        "at": "2026-12-06T15:17:21.819Z"
+      },
+      {
+        "type": "visit",
+        "id": "bantayog-para-sa-kapayapaan",
+        "at": "2026-12-06T13:16:34.440Z"
+      },
+      {
+        "type": "unfavorite",
+        "id": "bantayog-para-sa-kapayapaan",
+        "at": "2026-12-06T13:16:33.444Z"
+      },
+      {
+        "type": "login",
+        "at": "2026-12-06T13:09:26.227Z"
+      },
+      {
+        "type": "favorite",
+        "id": "bantayog-para-sa-kapayapaan",
+        "at": "2026-12-06T13:05:09.630Z"
+      },
+      {
+        "type": "favorite",
+        "id": "arsens-farmville",
+        "at": "2026-12-06T12:06:11.322Z"
+      },
+      {
+        "type": "visit",
+        "id": "arsens-farmville",
+        "at": "2026-12-06T12:06:09.875Z"
+      },
+      {
+        "type": "login",
+        "at": "2026-12-06T11:56:50.236Z"
+      },
+      {
+        "type": "login",
+        "at": "2026-12-06T11:49:00.724Z"
+      },
+      {
+        "type": "login",
+        "at": "2026-12-06T11:09:28.167Z"
+      },
+      {
+        "type": "login",
+        "at": "2026-12-06T07:40:08.937Z"
+      },
+      {
+        "type": "login",
+        "at": "2026-12-06T07:39:06.345Z"
+      },
+      {
+        "type": "login",
+        "at": "2026-12-06T07:37:29.067Z"
+      },
+      {
+        "type": "login",
+        "at": "2026-12-06T07:29:44.258Z"
+      },
+      {
+        "type": "login",
+        "at": "2026-12-06T07:05:12.576Z"
+      },
+      {
+        "type": "login",
+        "at": "2026-12-06T07:03:30.655Z"
+      },
+      {
+        "type": "join",
+        "at": "2026-12-06T06:45:37.180Z"
+      }
+    ]
+  }
+]
